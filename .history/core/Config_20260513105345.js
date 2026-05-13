@@ -1,0 +1,11 @@
+export const Config = {
+    POPULATION_SIZE: 50,
+    MUTATION_RATE: 0.1,
+    ELITISM_RATE: 0.2,
+    MAX_SPEED: 3,
+    CAR_WIDTH: 30,
+    CAR_HEIGHT: 50,
+    SENSOR_RAY_COUNT: 5,
+    SENSOR_RAY_LENGTH: 150,
+    SENSOR_RAY_SPREAD: Math.PI / 2,
+};
